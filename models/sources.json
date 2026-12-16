@@ -1,0 +1,43 @@
+{
+  "onshape_document": "https://cad.onshape.com/documents/a71f9d7db3a0df149935393c/w/a3231ecc55b7ddb31ccad3f9/e/0ac82f8fb36354f56e608c2e",
+  "workspace": "Main",
+  "export_date": "2026-12-15",
+  "files": [
+    {
+      "part": "FEZIBO Standing Desk Caster Mount Adapter1",
+      "file": "step/FEZIBO Standing Desk Caster Mount Adapter1.step",
+      "format": "STEP",
+      "units": "millimeter",
+      "resolution": null,
+      "sha256": "69fe022f377a57d0177751516884874a02765b170ba3895d4c34604169902a44",
+      "onshape_part": "Adapter1"
+    },
+    {
+      "part": "FEZIBO Standing Desk Caster Mount Adapter2",
+      "file": "step/FEZIBO Standing Desk Caster Mount Adapter2.step",
+      "format": "STEP",
+      "units": "millimeter",
+      "resolution": null,
+      "sha256": "8fdd2f208a3e43ed361915fdc7ced0eb1b6668af6b1c524ac190a8f52f647fd7",
+      "onshape_part": "Adapter2"
+    },
+    {
+      "part": "FEZIBO Standing Desk Caster Mount Adapter1",
+      "file": "stl/FEZIBO Standing Desk Caster Mount Adapter1.stl",
+      "format": "STL",
+      "units": "millimeter",
+      "resolution": "Fine",
+      "sha256": "125af91cf759989324a27fec8967dd770c0b80da62a4dfffe21c839ba292a3d0",
+      "onshape_part": "Adapter1"
+    },
+    {
+      "part": "FEZIBO Standing Desk Caster Mount Adapter2",
+      "file": "stl/FEZIBO Standing Desk Caster Mount Adapter2.stl",
+      "format": "STL",
+      "units": "millimeter",
+      "resolution": "Fine",
+      "sha256": "bcb3b1da7b6046f178c22f5c3ec8b45d5d7dea955770df832f671c3865147682",
+      "onshape_part": "Adapter2"
+    }
+  ]
+}
