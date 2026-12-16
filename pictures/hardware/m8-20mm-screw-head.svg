@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+<title id="title">M8 × 20 mm screw: maximum head diameter 16 mm and maximum head height 6.2 mm</title>
+<desc id="desc">Top view dimensions the widest head diameter at 16 mm maximum. Side view dimensions the entire head from its underside to its highest point at 6.2 mm maximum. The 20 mm screw length is measured from under the head to the tip.</desc>
+<defs>
+<marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 Z" fill="#0b7180"/></marker>
+<clipPath id="shaft"><path d="M674 346.8 H786 V620.8 L780 626.8 H680 L674 620.8 Z"/></clipPath>
+</defs>
+<rect width="1200" height="780" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="48" y="42" fill="#52616b" font-size="15" letter-spacing="2">HARDWARE / SCREW HEAD CLEARANCE</text>
+<text x="48" y="82" fill="#243446" font-size="30" font-weight="700">M8 × 20 mm screw — maximum head size</text>
+<text x="48" y="117" fill="#52616b" font-size="18">Both head limits must be met for the screw to fit the adapter.</text>
+<g fill="#52616b" font-size="16" letter-spacing="1.5" text-anchor="middle">
+<text x="240" y="190">TOP VIEW</text>
+<text x="730" y="190">SIDE VIEW</text>
+</g>
+<!-- Both views use the same scale of 14 SVG units per millimetre. -->
+<circle cx="240" cy="360" r="112" fill="#edf3f5" stroke="#243446" stroke-width="3"/>
+<path d="M208 342 L240 323 L272 342 V378 L240 397 L208 378 Z" fill="#d1dce1" stroke="#243446" stroke-width="2"/>
+<g fill="none" stroke="#0b7180" stroke-width="1.6">
+<path d="M128 484 V548 M352 484 V548"/>
+<path d="M128 530 H352" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+</g>
+<text x="240" y="570" text-anchor="middle" fill="#0b7180" font-size="25" font-weight="700">Ø16 mm MAX</text>
+<text x="240" y="603" text-anchor="middle" fill="#52616b" font-size="17">Measure the widest part of the head.</text>
+<!-- The rounded head is an example profile contained inside the maximum envelope. -->
+<path d="M674 346.8 H786 V620.8 L780 626.8 H680 L674 620.8 Z" fill="#d8e3e8" stroke="#243446" stroke-width="2.5"/>
+<g clip-path="url(#shaft)" fill="none" stroke="#8b9ba5" stroke-width="1.3">
+<path d="M666 367 L794 355 M666 384 L794 372 M666 401 L794 389 M666 418 L794 406 M666 435 L794 423 M666 452 L794 440 M666 469 L794 457 M666 486 L794 474 M666 503 L794 491 M666 520 L794 508 M666 537 L794 525 M666 554 L794 542 M666 571 L794 559 M666 588 L794 576 M666 605 L794 593 M666 622 L794 610"/>
+</g>
+<path d="M618 346.8 V330 Q620 260 730 260 Q840 260 842 330 V346.8 Z" fill="#edf3f5" stroke="#243446" stroke-width="3"/>
+<rect x="618" y="260" width="224" height="86.8" fill="none" stroke="#8b9ba5" stroke-width="1.3" stroke-dasharray="6 5"/>
+<g fill="none" stroke="#0b7180" stroke-width="1.6">
+<path d="M854 260 H915 M854 346.8 H915"/>
+<path d="M898 260 V346.8" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<path d="M606 346.8 H574 M664 626.8 H574"/>
+<path d="M590 346.8 V626.8" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<path d="M793 480 L875 528 H910"/>
+</g>
+<text x="924" y="311" fill="#0b7180" font-size="24" font-weight="700">6.2 mm MAX</text>
+<text x="560" y="486.8" text-anchor="middle" transform="rotate(-90 560 486.8)" fill="#0b7180" font-size="23" font-weight="700">20 mm under head</text>
+<text x="928" y="535" fill="#0b7180" font-size="22" font-weight="700">M8 thread</text>
+<text x="730" y="675" fill="#52616b" font-size="17" text-anchor="middle">Dashed outline: maximum head envelope.</text>
+<text x="48" y="742" fill="#52616b" font-size="16">Head profile, socket size, and thread spacing are schematic. The 20 mm length excludes the head.</text>
+</g>
+</svg>
