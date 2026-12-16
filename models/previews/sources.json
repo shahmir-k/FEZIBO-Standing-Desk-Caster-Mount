@@ -1,0 +1,34 @@
+{
+  "purpose": "README visualization only; use original models for printing",
+  "simplifier": "meshoptimizer 1.3.0",
+  "files": [
+    {
+      "part": "FEZIBO Standing Desk Caster Mount Adapter1",
+      "file": "FEZIBO Standing Desk Caster Mount Adapter1-preview.stl",
+      "source": "../stl/FEZIBO Standing Desk Caster Mount Adapter1.stl",
+      "sourceSha256": "125af91cf759989324a27fec8967dd770c0b80da62a4dfffe21c839ba292a3d0",
+      "sourceTriangles": 4980,
+      "previewTriangles": 1200,
+      "simplificationRelativeError": 0.0007197767263278365,
+      "simplificationFlags": [
+        "RegularizeLight"
+      ],
+      "coordinateDecimals": 6,
+      "sha256": "25b895a9b40e5ecef0da9955d6e9a741b8680de74e64d140c2277fc04ce22e0f"
+    },
+    {
+      "part": "FEZIBO Standing Desk Caster Mount Adapter2",
+      "file": "FEZIBO Standing Desk Caster Mount Adapter2-preview.stl",
+      "source": "../stl/FEZIBO Standing Desk Caster Mount Adapter2.stl",
+      "sourceSha256": "bcb3b1da7b6046f178c22f5c3ec8b45d5d7dea955770df832f671c3865147682",
+      "sourceTriangles": 13890,
+      "previewTriangles": 1200,
+      "simplificationRelativeError": 0.0004801653267350048,
+      "simplificationFlags": [
+        "RegularizeLight"
+      ],
+      "coordinateDecimals": 6,
+      "sha256": "d555183010b1bd93f5c93993dd5a3ff5784208641bdffaa7eaea0e7f75231b61"
+    }
+  ]
+}

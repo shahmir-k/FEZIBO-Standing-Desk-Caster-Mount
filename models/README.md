@@ -12,3 +12,5 @@ The STL files use millimeters and Onshape's Fine resolution setting. The STEP fi
 Print one of each part per caster mount, using the orientation shown in the main README. The Onshape link provides the original feature history; STEP exports contain solid geometry.
 
 [Export source and checksums](sources.json).
+
+[Interactive README previews and regeneration instructions](previews/README.md).
