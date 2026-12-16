@@ -2,13 +2,11 @@
 
 A 3D-printed adapter for mounting plate casters to a standing desk.
 
-<img src="pictures/3d-print-adapter/20261215_181411.jpg" alt="White printed adapter installed around the desk foot with an orange plate caster underneath" width="480">
+<img src="pictures/3d-print-adapter/20261215_181430.jpg" alt="Blue printed adapter installed on the desk foot showing the recessed mounting nuts" width="480">
 
 *Installed adapter and caster.*
 
-<img src="pictures/3d-print-adapter/20261215_181413.jpg" alt="Close-up of the white adapter and its four mounting bolts" width="280">
-<img src="pictures/3d-print-adapter/20261215_181428.jpg" alt="Blue printed adapter installed on the opposite end of the desk foot" width="280">
-<img src="pictures/3d-print-adapter/20261215_181430.jpg" alt="Another view of the blue adapter showing the recessed mounting nuts" width="280">
+<img src="pictures/3d-print-adapter/20261215_181413.jpg" alt="Close-up of the white adapter and its four mounting bolts" width="480">
 
 
 

@@ -1,0 +1,132 @@
+{
+  "title": "FEZIBO Standing Desk Caster Mount",
+  "description_file": "description.md",
+  "print_instructions_file": "print-settings.md",
+  "tags": [
+    "fezibo",
+    "standing desk",
+    "caster",
+    "castermount",
+    "petg",
+    "desk"
+  ],
+  "category_preference": "Household / Office",
+  "license": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+  "printer": "Biqu B1",
+  "layer_height": null,
+  "infill": "15-20%",
+  "supports": false,
+  "cover_image": "pictures/3d-print-adapter/20261215_181430.jpg",
+  "images": [
+    "pictures/3d-print-adapter/20261215_181430.jpg",
+    "pictures/3d-print-adapter/20261215_181413.jpg",
+    "pictures/plate-casters/bolt-pattern.png",
+    "pictures/3d-print-adapter/Screenshot 2026-12-15 at 6.59.25\u202fPM.png",
+    "pictures/compatibility/steel-foot-profile.png",
+    "pictures/compatibility/rivet-position.png",
+    "pictures/hardware/m8-20mm-screw-head.png",
+    "pictures/3d-print-adapter/20261215_184749.jpg",
+    "pictures/warnings/do-not-use-screw-in-casters.png"
+  ],
+  "models": [
+    {
+      "file": "models/step/FEZIBO Standing Desk Caster Mount Adapter2.step",
+      "sha256": "8fdd2f208a3e43ed361915fdc7ced0eb1b6668af6b1c524ac190a8f52f647fd7"
+    },
+    {
+      "file": "models/step/FEZIBO Standing Desk Caster Mount Adapter1.step",
+      "sha256": "69fe022f377a57d0177751516884874a02765b170ba3895d4c34604169902a44"
+    },
+    {
+      "file": "models/stl/FEZIBO Standing Desk Caster Mount Adapter2.stl",
+      "sha256": "bcb3b1da7b6046f178c22f5c3ec8b45d5d7dea955770df832f671c3865147682"
+    },
+    {
+      "file": "models/stl/FEZIBO Standing Desk Caster Mount Adapter1.stl",
+      "sha256": "125af91cf759989324a27fec8967dd770c0b80da62a4dfffe21c839ba292a3d0"
+    }
+  ],
+  "source_repository": "https://github.com/shahmir-k/FEZIBO-Standing-Desk-Caster-Mount",
+  "status": "form in progress",
+  "printer_brand": "Biqu",
+  "rafts": "Does Not Matter",
+  "resolution": null,
+  "capture_date": "2026-12-15",
+  "description_fingerprint_fnv1a": "67c5177f",
+  "print_notes_fingerprint_fnv1a": "f91c50df",
+  "description_sha256": "9c3c8a2896f6b98a96dde35d40b1eba13e2f268be66ae382550c72b9fe032979",
+  "print_notes_sha256": "9be7518836bc0d9cabac4fc0d6d21247be8394405bfe0b5e904cd4bc9683c573",
+  "ordered_gallery": [
+    {
+      "position": 1,
+      "source": "pictures/3d-print-adapter/20261215_181430.jpg",
+      "file": "../thingiverse/gallery/01-20261215_181430.jpg",
+      "cover": true,
+      "sha256": "0048a2ba4a7aee2c23579b19890debf01ec0c8021d18213d4d92996c98201a2d"
+    },
+    {
+      "position": 2,
+      "source": "pictures/3d-print-adapter/20261215_181413.jpg",
+      "file": "../thingiverse/gallery/02-20261215_181413.jpg",
+      "cover": false,
+      "sha256": "167eff0f7095154a4aa23166c7fcb00a4c8c8a5f12caac937fcb105be2773b6d"
+    },
+    {
+      "position": 3,
+      "source": "pictures/plate-casters/bolt-pattern.png",
+      "file": "../thingiverse/gallery/03-bolt-pattern.png",
+      "cover": false,
+      "sha256": "be9e3103b9d6d6794b676caf7a4eaf389c88b11685292d9ee4bf490ce8cd814d"
+    },
+    {
+      "position": 4,
+      "source": "pictures/3d-print-adapter/Screenshot 2026-12-15 at 6.59.25\u202fPM.png",
+      "file": "../thingiverse/gallery/04-Screenshot 2026-12-15 at 6.59.25\u202fPM.png",
+      "cover": false,
+      "sha256": "1240ac1b162c96d05c20a810f7a1de7c1022be60a4153bdf024052222979e677"
+    },
+    {
+      "position": 5,
+      "source": "pictures/compatibility/steel-foot-profile.png",
+      "file": "../thingiverse/gallery/05-steel-foot-profile.png",
+      "cover": false,
+      "sha256": "ab51d22052acf8c053d9c8437c7ff17a71b65a2794522571e3eec6681b98fbd4"
+    },
+    {
+      "position": 6,
+      "source": "pictures/compatibility/rivet-position.png",
+      "file": "../thingiverse/gallery/06-rivet-position.png",
+      "cover": false,
+      "sha256": "331dc2a676259d679748f7b8eefcaab027ef1c9160b21fb7051042b9cfe2015e"
+    },
+    {
+      "position": 7,
+      "source": "pictures/hardware/m8-20mm-screw-head.png",
+      "file": "../thingiverse/gallery/07-m8-20mm-screw-head.png",
+      "cover": false,
+      "sha256": "29d4fe250f255afb09d2af3366d08909564a61385e808edcbacd24bfa81bb017"
+    },
+    {
+      "position": 8,
+      "source": "pictures/3d-print-adapter/20261215_184749.jpg",
+      "file": "../thingiverse/gallery/08-20261215_184749.jpg",
+      "cover": false,
+      "sha256": "649d6066218e1b9341664ba79faacfb24be797039fb1274f51a48b2f4a1c2a58"
+    },
+    {
+      "position": 9,
+      "source": "pictures/warnings/do-not-use-screw-in-casters.png",
+      "file": "../thingiverse/gallery/09-do-not-use-screw-in-casters.png",
+      "cover": false,
+      "sha256": "8058e9764ab86ab4ecc8a982bd94f96ec0263b3b262f6d110880b2978663a786"
+    }
+  ],
+  "thingiverse_url": "https://www.thingiverse.com/thing:7452872",
+  "thingiverse_edit_url": "https://www.thingiverse.com/thing:7452872/edit",
+  "license_id": "CC-BY-NC-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "platform": "MakerWorld",
+  "draft_url": "https://makerworld.com/en/my/models/drafts/11201519/edit",
+  "category": "Office",
+  "master_listing": "../thingiverse/listing.json"
+}

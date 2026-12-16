@@ -1,0 +1,17 @@
+{
+  "title": "FEZIBO Standing Desk Caster Mount",
+  "summary_file": "summary.txt",
+  "description_file": "description.md",
+  "url": "https://www.printables.com/model/1960244-fezibo-standing-desk-caster-mount",
+  "edit_url": "https://www.printables.com/model/1960244-fezibo-standing-desk-caster-mount/edit",
+  "license": "CC-BY-NC-SA-4.0",
+  "source_master": "../thingiverse/listing.json",
+  "status": "corrected summary and description saved as draft",
+  "changes": [
+    "Restored clean 67-character summary",
+    "Restored inline photos and diagrams from the saved post",
+    "Restored section headings",
+    "Removed duplicate printing notes",
+    "Retained printer settings"
+  ]
+}
